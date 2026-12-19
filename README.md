@@ -53,6 +53,7 @@
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
+- [InvisibleBraces Clear Aligner & FSA/HSA Cost Calculator](https://invisiblebraces.co/tools/aligner-cost-calculator) - Free 2-year dental & orthodontic out-of-pocket estimator comparing in-office Invisalign vs direct aligners with dental insurance and 2027 US FSA ($3,500) / HSA ($4,500-$9,000) tax savings.
 
 ### Subscription management & Shopping
 
